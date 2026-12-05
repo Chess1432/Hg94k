@@ -2,7 +2,7 @@ export function BrandMark({ light = false }: { light?: boolean }) {
   return (
     <span className={`inline-flex items-center whitespace-nowrap shrink-0 ${light ? '-ml-3.5' : ''}`}>
       <img
-        src="/assets/aistudio/Screenshot_2026-12-04_054232_0e67527c.png"
+        src={`${import.meta.env.BASE_URL}assets/aistudio/Screenshot_2026-12-04_054232_0e67527c.png`}
         alt="HG94K"
         referrerPolicy="no-referrer"
         className={`w-auto object-contain select-none ${

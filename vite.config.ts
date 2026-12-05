@@ -6,6 +6,9 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // GitHub Pages project site: https://<user>.github.io/Hg94k/
+    // Vite rewrites built asset URLs using this base path.
+    base: '/Hg94k/',
     plugins: [
       react(),
       tailwindcss(),

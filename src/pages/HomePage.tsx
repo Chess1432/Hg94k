@@ -186,7 +186,7 @@ export function HomePage() {
               <div className="h-full min-h-[280px] rounded-xl overflow-hidden border border-slate-200 bg-slate-100">
                 {!heroImgFailed ? (
                   <img
-                    src="/src/assets/images/hero_cloud_infrastructure_1796294854731.jpg"
+                    src={`${import.meta.env.BASE_URL}src/assets/images/hero_cloud_infrastructure_1796294854731.jpg`}
                     alt="ศูนย์ปฏิบัติการโครงสร้างพื้นฐานและเทคโนโลยีองค์กร HG94K"
                     referrerPolicy="no-referrer"
                     onError={() => setHeroImgFailed(true)}
@@ -299,7 +299,7 @@ export function HomePage() {
             <div className="bg-white border border-slate-200 rounded-xl overflow-hidden grid grid-cols-1 sm:grid-cols-12 items-stretch">
               <div className="sm:col-span-5 bg-slate-100 min-h-[180px]">
                 <img
-                  src="/src/assets/images/service_dns_network_1796294854142.jpg"
+                  src={`${import.meta.env.BASE_URL}src/assets/images/service_dns_network_1796294854142.jpg`}
                   alt="ภาพจำลองระบบเครือข่าย DNS และการเชื่อมต่อเซิร์ฟเวอร์"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover"
@@ -317,7 +317,7 @@ export function HomePage() {
             <div className="bg-white border border-slate-200 rounded-xl overflow-hidden grid grid-cols-1 sm:grid-cols-12 items-stretch">
               <div className="sm:col-span-5 bg-slate-100 min-h-[180px]">
                 <img
-                  src="/src/assets/images/service_web_architecture_1796294854346.jpg"
+                  src={`${import.meta.env.BASE_URL}src/assets/images/service_web_architecture_1796294854346.jpg`}
                   alt="สภาพแวดล้อมการทำงานของทีมวิศวกรรมเว็บไซต์ HG94K"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover"
